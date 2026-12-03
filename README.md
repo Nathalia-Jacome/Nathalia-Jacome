@@ -9,6 +9,9 @@
   <a href="https://orcid.org/seu-orcid" target="_blank">
     <img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" />
   </a>
+  <a href="http://lattes.cnpq.br/seu-id-lattes" target="_blank">
+    <img src="https://img.shields.io/badge/Lattes-004A8F?style=flat-square&logoColor=white" alt="Lattes" />
+  </a>
   <a href="mailto:seu.email@exemplo.com">
     <img src="https://img.shields.io/badge/Email-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
