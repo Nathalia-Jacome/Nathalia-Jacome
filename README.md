@@ -3,16 +3,16 @@
 **Data Analytics · Enterprise Development (SAP) · Bioinformatics**
 
 <p>
-  <a href="https://www.linkedin.com/in/seu-usuario" target="_blank">
+  <a href="https://www.linkedin.com/in/nathaliajacomels/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://orcid.org/seu-orcid" target="_blank">
+  <a href="https://orcid.org/0000-0001-8452-8790" target="_blank">
     <img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" />
   </a>
-  <a href="http://lattes.cnpq.br/seu-id-lattes" target="_blank">
+  <a href="https://busca-cv-lattes.cnpq.br/curriculo/7354296627247196" target="_blank">
     <img src="https://img.shields.io/badge/Lattes-004A8F?style=flat-square&logoColor=white" alt="Lattes" />
   </a>
-  <a href="mailto:seu.email@exemplo.com">
+  <a href="mailto:nathaliajacomels@outlook.com">
     <img src="https://img.shields.io/badge/Email-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
